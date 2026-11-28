@@ -1,0 +1,53 @@
+{
+ "1": {
+  "rejilla": 720,
+  "iteraciones": [
+   23,
+   26,
+   28,
+   31,
+   33
+  ],
+  "evaluaciones": 997,
+  "arranque_elegido": 2
+ },
+ "2": {
+  "rejilla": 0,
+  "iteraciones": [
+   17,
+   18,
+   23,
+   17,
+   18,
+   19
+  ],
+  "evaluaciones": 474,
+  "arranque_elegido": 0
+ },
+ "3": {
+  "rejilla": 0,
+  "iteraciones": [
+   20,
+   31,
+   16,
+   21,
+   14,
+   29
+  ],
+  "evaluaciones": 648,
+  "arranque_elegido": 0
+ },
+ "4": {
+  "rejilla": 0,
+  "iteraciones": [
+   13,
+   25,
+   24,
+   22,
+   29,
+   14
+  ],
+  "evaluaciones": 781,
+  "arranque_elegido": 0
+ }
+}

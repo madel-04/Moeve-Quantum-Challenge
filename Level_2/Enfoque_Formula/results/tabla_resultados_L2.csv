@@ -1,0 +1,6 @@
+"Nivel, método","Mejor plan, factible",Gap (frente a),"P(factible), P(óptimo)",Consultas,LP,Anchura / profundidad / 2q
+"2a, Grover DH 15 q (equipo)","11100100111010011 · 20.375,43 ✔","0 % (discreto) · 9,78 % (continuo)","1,000, 1,000 (fracción de ejecuciones)","611 oráculos (732 en total), P90",0,15 / 51.246 / 39.634
+"2a, oráculo HDS compilado (nuestro)",— (solo oráculo verificado),"techo 20.400,43 (import. 50) · 9,67 % (continuo)",0 discrepancias en 1.941 planes,—,0,"26 / 34,656 / 20,876"
+"2b, QAOA p=2 oficial 11 q + LP","11100100111 + LP · 20.612,12 ✔","0 % (mixed-integer) · 8,73 % (continuo)","0.643, 0.0055","15,418 shots",2.048 (tabla),"11 / 8,151 / 4,092"
+"2b, CVaR-VQE + LP por muestra 11 q","11100100111 + LP · 20.612,12 ✔","0 % (mixed-integer) · 8,73 % (continuo)","0.693, 0.0005","39,605 shots","2,024",11 / 25 / 22
+"2b fórmula, QAOA p=2 9 q + severidad clásica (coste a priori)","111010001 + z = 0.680 · 22.226,07 ✔","0 % (su codificación) · 1,59 % (continuo)","0.730, 0.0095","11,242 shots",0 (11.970 evaluaciones de la fórmula),"9 / 7,394 / 3,842"
